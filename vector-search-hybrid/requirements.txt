@@ -1,0 +1,6 @@
+onnxruntime
+tokenizers
+numpy
+tqdm
+minsearch
+gitsource
